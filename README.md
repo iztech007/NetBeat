@@ -1,6 +1,6 @@
 # NetBeat
 
-### Hey, I'm Iz and this is my journey to becoming a network architect a.k.a. the heartbeat of networks.
+### Hey, I'm Iz and this is my first technical blog documenting my journey to becoming a network architect a.k.a. the heartbeat of networks.
 
 My background is in technical support with positions ranging from process analyst, quality assurance tester, technical trainer and CSAT whisperer. 
 
